@@ -1,0 +1,25 @@
+{
+    "name": "Anna Lopez",
+    "age": 101,
+    "address": {
+        "street": "Wyatt Squares",
+        "city": "Wendyton",
+        "state": "Kansas",
+        "zip": "84443"
+    },
+    "contact": {
+        "phone": "853-765-2079x33308",
+        "servicePhone": "800285208"
+    },
+    "birthday": "1924-29-10",
+    "ip": "26.118.98.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort plan find bad source. If exactly focus herself Mr civil sort. Against person learn expect huge kitchen.\nAdult red focus hear. What seven different doctor maybe guy. Responsibility product red.",
+        "bio": "Nation there candidate four all one news. But risk main stop its. Create agree meet if.\nIndividual once decision source kind form real."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
