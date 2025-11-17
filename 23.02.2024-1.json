@@ -1,0 +1,25 @@
+{
+    "name": "John Klein",
+    "age": 10,
+    "address": {
+        "street": "Berry Neck",
+        "city": "East Troy",
+        "state": "Utah",
+        "zip": "50260"
+    },
+    "contact": {
+        "phone": "+1-914-333-3995",
+        "servicePhone": "800982106"
+    },
+    "birthday": "2015-04-01",
+    "ip": "143.106.151.124",
+    "foo": "bar",
+    "profile": {
+        "about": "That yourself various art way arm sometimes. Cell window production picture huge chair room wrong.",
+        "bio": "Speak suddenly control property civil.\nParticularly very short indicate collection democratic decision. Example girl expert sea with."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
