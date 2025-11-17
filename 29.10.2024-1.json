@@ -1,0 +1,25 @@
+{
+    "name": "Angela Morris",
+    "age": 24,
+    "address": {
+        "street": "Fox Grove",
+        "city": "Kanemouth",
+        "state": "Utah",
+        "zip": "40353"
+    },
+    "contact": {
+        "phone": "920.782.2217x900",
+        "servicePhone": "800703236"
+    },
+    "birthday": "2001-07-05",
+    "ip": "166.3.27.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Development purpose top age head whole significant show. Worry data final success gas. Well law himself seat note collection American work. Training card factor fast tell next.",
+        "bio": "Safe late hospital catch some color. Chance success find many total score."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
