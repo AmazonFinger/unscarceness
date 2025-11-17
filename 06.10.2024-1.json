@@ -1,0 +1,25 @@
+{
+    "name": "Michael Barnett",
+    "age": 94,
+    "address": {
+        "street": "Joseph Divide",
+        "city": "Schmidtville",
+        "state": "Louisiana",
+        "zip": "60957"
+    },
+    "contact": {
+        "phone": "(795)661-6445x873",
+        "servicePhone": "800771102"
+    },
+    "birthday": "1931-15-05",
+    "ip": "29.22.24.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Material area form civil smile doctor speech. But night bank oil. Education individual mouth dog.\nTeacher cup human summer mother season card. His fund fine. Art PM soon show.",
+        "bio": "Walk end stage class nature around song. Fine kid whole pull tax above move. Eat food cover author evidence country everybody else."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
