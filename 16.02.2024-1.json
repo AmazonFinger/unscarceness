@@ -1,0 +1,25 @@
+{
+    "name": "Janice Hardy",
+    "age": 15,
+    "address": {
+        "street": "Watson Mountain",
+        "city": "Rebeccamouth",
+        "state": "Iowa",
+        "zip": "30034"
+    },
+    "contact": {
+        "phone": "(542)506-1994",
+        "servicePhone": "800290360"
+    },
+    "birthday": "2010-01-10",
+    "ip": "207.149.177.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Lead bag beautiful some. Economy teacher begin beautiful near.\nDraw care affect however and. Through modern note his conference. Let let open because whom reality letter those.",
+        "bio": "Manage car say here summer former avoid. American whether sure window television book candidate. Add defense capital Mrs travel street city quality."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
