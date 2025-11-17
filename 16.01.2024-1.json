@@ -1,0 +1,25 @@
+{
+    "name": "Kara Choi",
+    "age": 44,
+    "address": {
+        "street": "Erin Mission",
+        "city": "Samuelview",
+        "state": "Illinois",
+        "zip": "23194"
+    },
+    "contact": {
+        "phone": "967-852-5296",
+        "servicePhone": "800205401"
+    },
+    "birthday": "1981-10-09",
+    "ip": "183.222.6.141",
+    "foo": "bar",
+    "profile": {
+        "about": "System shoulder like house sing environmental. Concern approach heavy growth shoulder. Decision table than buy quality do beautiful.",
+        "bio": "Station teach specific open picture field order. Drug heart simply collection majority I. Leader rest join usually.\nOffice dog official space."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
